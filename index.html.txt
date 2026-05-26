@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ??</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background: #0f0f1a;
+      color: white;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    section{
+      margin: 50px 0;
+    }
+
+    h1,h2,h3{
+      color: #ffb6c1;
+    }
+
+    img{
+      max-width: 100%;
+      border-radius: 15px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:10px 20px;
+      margin-top:10px;
+      background:#ff4d6d;
+      color:white;
+      border-radius:10px;
+      text-decoration:none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- INTRO -->
+  <section>
+    <h1>Happy Birthday ??</h1>
+    <p>this website is just a small piece of my feelings for you</p>
+  </section>
+
+
+  <!-- THEN ? NOW -->
+  <section>
+    <h2>then ? now ??</h2>
+    <p>from childhood memories to the person you are today</p>
+
+    <div style="max-width:600px;margin:auto;display:flex;flex-direction:column;gap:25px;">
+
+      <!-- Childhood -->
+      <div>
+        <h3>childhood ?</h3>
+        <img src="https://i.ibb.co/fVfm2spG">
+      </div>
+
+      <!-- Now -->
+      <div>
+        <h3>now ??</h3>
+
+        <img src="https://i.ibb.co/QvwHS4xg" style="margin-bottom:10px;">
+        <img src="https://i.ibb.co/jPZC6GT9" style="margin-bottom:10px;">
+        <img src="https://i.ibb.co/JRrgs3py">
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- US SECTION -->
+  <section>
+    <h2>us ??</h2>
+    <p>just two people who became each other’s favorite place</p>
+
+    <div style="
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(150px, 1fr));
+      gap:15px;
+      max-width:600px;
+      margin:auto;
+    ">
+
+      <img src="https://i.ibb.co/849z6ycb">
+      <img src="https://i.ibb.co/5WBxBxNB">
+
+    </div>
+
+    <p style="margin-top:20px;">
+      every memory with you feels like my favourite place ??
+    </p>
+  </section>
+
+
+  <!-- SONGS -->
+  <section>
+    <h2>songs that sound like you ??</h2>
+    <p>every relationship has a soundtrack. this is ours.</p>
+
+    <a class="btn" href="https://spotify.com" target="_blank">
+      Open Playlist
+    </a>
+  </section>
+
+
+  <!-- QUIZ -->
+  <section>
+    <h2>let’s test your memory ??</h2>
+
+    <p>who said “i love you” first?</p>
+    <p>who gets angry faster?</p>
+    <p>our most repeated phrase?</p>
+    <p>who’s more dramatic?</p>
+
+    <p style="margin-top:20px;">congrats, you survived this relationship ??</p>
+  </section>
+
+
+  <!-- SECRET -->
+  <section>
+    <h2>classified information ??</h2>
+    <p>access granted because you’re cute.</p>
+
+    <ul style="list-style:none;padding:0;">
+      <li>flirty texts</li>
+      <li>hidden compliments</li>
+      <li>spicy jokes</li>
+      <li>things i wanted to say but got shy</li>
+    </ul>
+  </section>
+
+
+  <!-- FUTURE -->
+  <section>
+    <h2>still not done with you btw</h2>
+
+    <ul style="list-style:none;padding:0;">
+      <li>late night drives</li>
+      <li>matching hoodies</li>
+      <li>more memories</li>
+      <li>more birthdays together</li>
+    </ul>
+  </section>
+
+
+  <!-- END -->
+  <section>
+    <h1>out of every person in this world…</h1>
+    <p>somehow, I found you.</p>
+
+    <h2>and honestly? that’s my favorite thing ever ??</h2>
+
+    <h2>Happy Birthday baby ??</h2>
+  </section>
+
+</body>
+</html>
